@@ -7,12 +7,19 @@
     <img src="https://img.shields.io/badge/Android-8+-3DDC84?logo=android" alt="Android Version">
     <img src="https://img.shields.io/badge/Android_16-Compatible-3DDC84?logo=android" alt="Android 16">
     <img src="https://img.shields.io/badge/License-Apache_2.0-blue" alt="License">
+    <img src="https://img.shields.io/github/v/release/Swimteam0/nrfr-android16-optimized?style=flat" alt="Release">
   </p>
 </div>
 
 ## 📋 项目说明
 
 本项目是 [Ackites/Nrfr](https://github.com/Ackites/Nrfr) 的 **Android 16 兼容优化版本**。
+
+## 📥 下载
+
+**最新版本**: [v1.0.4](https://github.com/Swimteam0/nrfr-android16-optimized/releases/tag/v1.0.4)
+
+[![Download APK](https://img.shields.io/github/downloads/Swimteam0/nrfr-android16-optimized/v1.0.4/app-debug.apk?style=for-the-badge&label=Download%20APK)](https://github.com/Swimteam0/nrfr-android16-optimized/releases/download/v1.0.4/app-debug.apk)
 
 ### 🔧 Android 16 优化内容
 
